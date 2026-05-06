@@ -1,0 +1,7 @@
+SmallestNumberOfArray
+++++++++++++++++++++++++
+
+function SmallestNumberOfArray(arr){
+    return Math.min(...arr);
+}
+console.log(SmallestNumberOfArray([21,43,54,7675,2,877]));
